@@ -1,0 +1,135 @@
+{
+    "version": 1,
+    "name": "ArmasDebug",
+    "maps": [
+        {
+            "name": "debug",
+            "id": "e96fac3a-d51e-4266-adc0-3fca23cdbee1",
+            "actions": [
+                {
+                    "name": "arma1",
+                    "type": "Button",
+                    "id": "5862c5c7-ed30-477c-9013-aac5d5b9485f",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "arma2",
+                    "type": "Button",
+                    "id": "8dd53a82-46d0-4393-95f0-985d93799a9d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "arma3",
+                    "type": "Button",
+                    "id": "dad13534-d711-4733-a976-13ec58a99447",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "arma4",
+                    "type": "Button",
+                    "id": "ff276bda-2347-496d-955e-ac0b325a2db3",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "arma5",
+                    "type": "Button",
+                    "id": "b813054a-0231-49c6-b7f7-3db440e382e2",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "arma6",
+                    "type": "Button",
+                    "id": "de2a4d4d-14d9-427e-9996-36adb7c4ec74",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "cd16b699-a146-4ebd-a3c4-fe86f18b1ac9",
+                    "path": "<Keyboard>/1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "arma1",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "02871385-8a13-449c-8315-df1582d70b5f",
+                    "path": "<Keyboard>/2",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "arma2",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a307953b-74f6-4a32-aba9-cc3482eb440e",
+                    "path": "<Keyboard>/3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "arma3",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3804ef41-3297-4d22-b3de-2fac67955565",
+                    "path": "<Keyboard>/4",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "arma4",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d2a95b5c-d855-4c7c-bec1-412406aeff30",
+                    "path": "<Keyboard>/5",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "arma5",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3cea3891-9564-41ce-8913-8f2404b21d7c",
+                    "path": "<Keyboard>/6",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "arma6",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

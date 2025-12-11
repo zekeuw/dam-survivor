@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05cdbe68c49f2f645bc2d80da73e6caa, type: 3}
+  m_Name: Oleada 1-1
+  m_EditorClassIdentifier: Assembly-CSharp::Wavedatos
+  EnemyPrefab: {fileID: 593401305525943326, guid: 05873c766a14076439c8d122d43e2150, type: 3}
+  SpawnRate: 0.1
+  CantidadDeEnemigos: 2000
+  OleadaTime: 10
